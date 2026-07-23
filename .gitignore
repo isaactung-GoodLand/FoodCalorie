@@ -1,0 +1,35 @@
+# Gradle
+.gradle/
+gradle-8.2/
+gradle-8.2-bin.zip
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android build
+app/build/
+app/release/
+*.apk
+*.aab
+
+# Local config
+local.properties
+gradle.properties.local
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Heap dump
+*.hprof
+
+# Python test artifacts
+__pycache__/
+*.pyc
+
+# Scripts (optional helper scripts)
+send_apk.sh
+send_via_curl.py
+run_local_test.py
+build_and_send_apk.sh
+gradle-syntax-check.sh

@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="512dp"
+    android:height="512dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    
+    <!-- Background Circle (Soft Green) -->
+    <path
+        android:pathData="M256,256m-240,0a240,240 0,1 1,480 0a240,240 0,1 1,-480 0"
+        android:fillColor="#4CAF50"/>
+    
+    <!-- Inner White Plate -->
+    <path
+        android:pathData="M256,256m-160,0a160,160 0,1 1,320 0a160,160 0,1 1,-320 0"
+        android:fillColor="#FFFFFF"/>
+        
+    <!-- Spoon on the left (Orange Accent) -->
+    <path
+        android:pathData="M180,180 C180,140 210,140 210,180 C210,210 195,240 195,280 L195,360 C195,365 190,370 185,370 C180,370 175,365 175,360 L175,280 C175,240 180,210 180,180 Z"
+        android:fillColor="#FF9800"/>
+        
+    <!-- Fork on the right (Orange Accent) -->
+    <path
+        android:pathData="M315,140 L315,220 L305,220 L305,140 L295,140 L295,220 L285,220 L285,140 L275,140 L275,240 C275,260 290,280 305,280 L305,360 C305,365 310,370 315,370 C320,370 325,365 325,360 L325,280 C340,280 355,260 355,240 L355,140 Z"
+        android:fillColor="#FF9800"/>
+        
+    <!-- Apple / Food silhouette in the center -->
+    <path
+        android:pathData="M256,210 C240,210 230,220 230,235 C230,265 282,265 282,235 C282,220 272,210 256,210 Z"
+        android:fillColor="#E91E63"/>
+    <path
+        android:pathData="M256,210 Q262,195 270,190"
+        android:strokeColor="#4CAF50"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"/>
+        
+    <!-- Scanner Laser Line (Red) -->
+    <path
+        android:pathData="M64,256 L448,256"
+        android:strokeColor="#FF5252"
+        android:strokeWidth="12"
+        android:strokeLineCap="round"/>
+</vector>

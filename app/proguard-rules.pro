@@ -1,0 +1,3 @@
+-keep class com.google.mlkit.** { *; }
+-keep class com.example.foodcalorie.** { *; }
+-keep class androidx.camera.** { *; }

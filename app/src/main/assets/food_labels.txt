@@ -1,0 +1,45 @@
+background
+apple
+banana
+bread
+pizza
+burger
+salad
+pasta
+dessert
+cake
+chicken
+beef
+pork
+rice
+noodle
+egg
+cheese
+sandwich
+soup
+sushi
+steak
+french fries
+tomato
+potato
+carrot
+orange
+grape
+strawberry
+watermelon
+seafood
+fish
+ice cream
+chocolate
+cookie
+hot dog
+pancake
+waffle
+donut
+croissant
+muffin
+toast
+bacon
+sausage
+ham
+pie
